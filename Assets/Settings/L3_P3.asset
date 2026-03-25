@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2812e21b85dd2594abcc2a7500f14c9d, type: 3}
+  m_Name: L3_P3
+  m_EditorClassIdentifier: 
+  enemyPrefabs:
+  - {fileID: 7595497148185350640, guid: 7502dc3c5f40c1740bd48d87d609fb30, type: 3}
+  - {fileID: 2439720777627726370, guid: b7fd4695e84d2084fbd3e187bee0a178, type: 3}
+  - {fileID: 2955877482292385804, guid: 7ea1f4722460e2b4ea762d732acb4580, type: 3}
+  count: 5
+  spawnInterval: 2.5
+  startDelay: 0
+  spawnPosition: {x: 6.5, y: 0}
+  randomPosition: 1
+  spawnArea:
+    serializedVersion: 2
+    x: 5
+    y: -4
+    width: 3
+    height: 8

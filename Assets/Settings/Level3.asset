@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba058e51dfb792c40861d33742477fc1, type: 3}
+  m_Name: Level3
+  m_EditorClassIdentifier: 
+  levelName: Level3
+  phases:
+  - {fileID: 11400000, guid: d51f46e8f06a8d44a835d2b3f45d26b8, type: 2}
+  - {fileID: 11400000, guid: 476d3cbb62283d64c839e0fa2785cd5e, type: 2}
+  - {fileID: 11400000, guid: 162e9e151bafded4daf328cada36e693, type: 2}
+  bossPrefab: {fileID: 3352876713634731470, guid: 4b4a435b68d20404288b77890d3fa0be, type: 3}
+  requiresKeys: 1
